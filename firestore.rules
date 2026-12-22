@@ -1,11 +1,61 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /users/{userId} {
-      allow read: if request.auth != null;
-      allow create: if request.auth != null && request.auth.uid == userId;
-      allow update: if request.auth != null && request.auth.uid == userId;
-      allow delete: if false;
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    function hasRole(roles) {
+      return signedIn()
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.get('role', 'student') in roles;
+    }
+    function isAdmin() {
+      return hasRole(['admin']);
+    }
+    function isStaff() {
+      return hasRole(['admin', 'teacher']);
+    }
+
+    // Users edit their own profile, but only an administrator can change a role.
+    match /users/{uid} {
+      allow read: if signedIn();
+      allow create: if (isOwner(uid) && request.resource.data.get('role', 'student') == 'student') || isAdmin();
+      allow update: if (isOwner(uid) && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role', 'uid', 'email'])) || isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // Course content edited in the admin app. The site loads it before sign-in.
+    match /content_topics/{id} {
+      allow read: if true;
+      allow write: if isStaff();
+    }
+    match /content_tests/{id} {
+      allow read: if true;
+      allow write: if isStaff();
+    }
+
+    match /gis_labs/{id} {
+      allow read: if isOwner(resource.data.uid) || isStaff();
+      allow create: if isOwner(request.resource.data.uid);
+      allow update: if isOwner(resource.data.uid) && request.resource.data.uid == resource.data.uid;
+      allow delete: if isOwner(resource.data.uid) || isAdmin();
+    }
+    match /gis_cases/{id} {
+      allow read: if isOwner(resource.data.uid) || isStaff();
+      allow create: if isOwner(request.resource.data.uid);
+      allow update: if isOwner(resource.data.uid) && request.resource.data.uid == resource.data.uid;
+      allow delete: if isOwner(resource.data.uid) || isAdmin();
+    }
+
+    // Multiplayer game: every player in a room writes their own guess to the room document.
+    match /georooms/{code} {
+      allow read: if signedIn();
+      allow create: if isOwner(request.resource.data.hostId);
+      allow update: if signedIn() && request.resource.data.hostId == resource.data.hostId;
+      allow delete: if isOwner(resource.data.hostId) || isAdmin();
     }
   }
 }

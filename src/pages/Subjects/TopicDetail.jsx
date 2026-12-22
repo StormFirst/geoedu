@@ -9,6 +9,7 @@ import {
 } from 'lucide-react'
 import { SUBJECTS, TOPICS, TESTS } from '../../data/mockData'
 import { PRESENTATIONS } from '../../data/presentationsData'
+import PresentationViewer, { isPdf } from './components/PresentationViewer'
 import toast from 'react-hot-toast'
 import clsx from 'clsx'
 import { ref, getDownloadURL } from 'firebase/storage'
@@ -45,6 +46,13 @@ export default function TopicDetail() {
 
   // Fetch topic content from Firebase Storage (optimized with Stale-While-Revalidate caching)
   useEffect(() => {
+    // Text written in the admin app replaces the file in Storage
+    if (topic?.theoryHtml !== undefined) {
+      setStorageContent(topic.theoryHtml)
+      setIsLoadingContent(false)
+      return
+    }
+
     if (isDemoMode || !storage) {
       setStorageContent(null)
       setIsLoadingContent(false)
@@ -122,6 +130,18 @@ export default function TopicDetail() {
     setPresentationCompleted(localStorage.getItem(`completed_presentation_${topicId}`) === 'true')
     setPracticalCompleted(localStorage.getItem(`completed_practical_${topicId}`) === 'true')
   }, [topicId])
+
+  const selectedPresentation = (PRESENTATIONS[topicId] || []).find((p) => p.url === selectedPresentationUrl)
+
+  const markPresentationViewed = () => {
+    if (presentationCompleted) return
+    setPresentationCompleted(true)
+    toast.success(
+      lang === 'uz'
+        ? "Taqdimot o'rganildi! Amaliy topshiriqlar bo'limi ochildi."
+        : "Presentation studied! Practical tasks tab unlocked."
+    )
+  }
 
   const isTabLocked = (tabId) => {
     if (tabId === 'nazariy') return false
@@ -680,17 +700,7 @@ Format: Return the output formatted in beautiful, clean markdown with icons. Inc
                           </div>
                           <div className="flex gap-2">
                             <button
-                              onClick={() => {
-                                setSelectedPresentationUrl(pres.url)
-                                if (!presentationCompleted) {
-                                  setPresentationCompleted(true)
-                                  toast.success(
-                                    lang === 'uz'
-                                      ? "Taqdimot o'rganildi! Amaliy topshiriqlar bo'limi ochildi."
-                                      : "Presentation studied! Practical tasks tab unlocked."
-                                  )
-                                }
-                              }}
+                              onClick={() => setSelectedPresentationUrl(pres.url)}
                               className="flex-1 text-center py-2 px-3 rounded-lg text-xs font-semibold bg-orange-50 hover:bg-orange-100 text-orange-600 dark:bg-orange-950/30 dark:hover:bg-orange-950/50 dark:text-orange-400 transition-colors"
                             >
                               {lang === 'uz' ? "Slaydni ko'rish" : lang === 'ru' ? "Смотреть слайды" : "View Slides"}
@@ -700,7 +710,10 @@ Format: Return the output formatted in beautiful, clean markdown with icons. Inc
                               target="_blank"
                               rel="noreferrer"
                               className="py-2 px-3 rounded-lg text-xs font-semibold bg-gray-50 hover:bg-gray-100 text-gray-600 border border-gray-200 dark:bg-gray-700 dark:hover:bg-gray-600 dark:text-gray-200 dark:border-gray-600 transition-colors flex items-center justify-center"
-                              onClick={() => toast.success(`"${pres.title}" yuklab olish boshlandi`)}
+                              onClick={() => {
+                                toast.success(`"${pres.title}" yuklab olish boshlandi`)
+                                markPresentationViewed()
+                              }}
                             >
                               {lang === 'uz' ? "Yuklab olish" : lang === 'ru' ? "Скачать" : "Download"}
                             </a>
@@ -710,16 +723,16 @@ Format: Return the output formatted in beautiful, clean markdown with icons. Inc
                     </div>
                   </div>
 
-                  {selectedPresentationUrl && (
+                  {selectedPresentation && (
                     <div className="bg-white dark:bg-gray-800 rounded-2xl p-4 border border-gray-200 dark:border-gray-700 shadow-xl overflow-hidden transition-all duration-300">
                       <div className="flex justify-between items-center mb-4 pb-2 border-b border-b-gray-100 dark:border-b-gray-700">
                         <h4 className="font-bold text-gray-900 dark:text-white text-base flex items-center gap-2">
                           <span className="w-2 h-2 rounded-full bg-orange-500 animate-pulse"></span>
-                          {lang === 'uz' ? "Slaydlar ko'rinishi (Google Docs Viewer)" : lang === 'ru' ? "Просмотр слайдов" : "Slides Preview"}
+                          {lang === 'uz' ? "Slaydlar ko'rinishi" : lang === 'ru' ? "Просмотр слайдов" : "Slides Preview"}
                         </h4>
                         <div className="flex gap-2">
                           <button
-                            onClick={() => window.open(`https://docs.google.com/viewer?url=${encodeURIComponent(selectedPresentationUrl)}`, '_blank')}
+                            onClick={() => window.open(isPdf(selectedPresentation) ? selectedPresentationUrl : `https://docs.google.com/viewer?url=${encodeURIComponent(selectedPresentationUrl)}`, '_blank')}
                             className="text-xs font-semibold text-orange-600 hover:text-orange-700 bg-orange-50 hover:bg-orange-100 dark:bg-orange-950/30 dark:hover:bg-orange-950/50 dark:text-orange-400 px-3 py-1.5 rounded-lg transition-colors"
                           >
                             {lang === 'uz' ? "To'liq ekranda ochish" : lang === 'ru' ? "Открыть во весь экран" : "Open Full Screen"}
@@ -732,20 +745,12 @@ Format: Return the output formatted in beautiful, clean markdown with icons. Inc
                           </button>
                         </div>
                       </div>
-                      <div className="relative w-full aspect-video rounded-xl overflow-hidden border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900">
-                        <iframe
-                          src={`https://docs.google.com/viewer?url=${encodeURIComponent(selectedPresentationUrl)}&embedded=true`}
-                          width="100%"
-                          height="100%"
-                          frameBorder="0"
-                          title="Google Docs Viewer"
-                          className="w-full h-full"
-                          allowFullScreen
-                          allow="fullscreen"
-                        >
-                          Taqdimot yuklanmadi.
-                        </iframe>
-                      </div>
+                      <PresentationViewer
+                        key={selectedPresentation.url}
+                        presentation={selectedPresentation}
+                        lang={lang}
+                        onViewed={markPresentationViewed}
+                      />
                       <p className="text-xs text-gray-400 mt-2 text-center">
                         {lang === 'uz' ? "Slaydlar yuklanishi uchun bir necha soniya vaqt ketishi mumkin." : "It may take a few seconds to load the slides."}
                       </p>

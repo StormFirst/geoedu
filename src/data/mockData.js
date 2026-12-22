@@ -76,8 +76,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Kursning maqsadi va vazifalari. Yerning shakli va o‘lchamlari</h2><p>Topografiya va kartografiya fanining maqsadi va vazifalari. Geodeziya va topografiyani ta’rifi va uning vazifalari, boshqa fanlar bilan aloqasi Yerning shakli va o‘lchamlari.</p><p>Topografiya — yer yuzasini batafsil o'lchash, tasvirlash va xaritaga tushirish fani. Kurs topografik o'lchash va rasmiylashtirish, plan va xarita tuzish, geodezik asboblar bilan ishlash kompetensiyalarini shakllantiradi.</p><h3>Yerning shakli</h3><p>Yer shar shaklida emas, balki geoid shaklida bo'lib, qutblardan biroz yassilangan ellipsoid (sferoid) ko'rinishiga yaqin. Krasovskiy ellipsoidida: a = 6 378 245 m, b = 6 356 863 m, 1/f = 298.3.</p><h3>Asosiy tushunchalar</h3><ul><li><strong>Geoid</strong> — o'rtacha dengiz sathiga mos keluvchi tenglik yuzasi</li><li><strong>Ellipsoid</strong> — hisob-kitob uchun qabul qilingan matematik model</li><li><strong>Plan</strong> — kichik hududni gorizontal tekislikka proyeksiyalash</li><li><strong>Xarita</strong> — katta hududni masshtabda tasvirlash</li></ul>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "45:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Ww7xjoSW0Bw",
+      "videoDuration": "13:34",
       "hasTest": true,
       "hasPractical": true,
       "duration": "45 daqiqa",
@@ -95,8 +95,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Plan, xarita va profillar to‘g‘risida tushuncha. Plan, xaritalarning masshtablari. Topografik xarita, planlarning nomenklaturasi</h2><p>Xarita, plan va profil. Topografik plan va xaritalar uchun shartli belgilar.  Masshtablar: sonli, chiziqli va ko‘ndalang masshtablar. Masshtab aniqligi. Topografik plan va xaritalar nomenklaturasi.</p><p>Plan va xaritaning asosiy farqi: plan kichik maydon uchun, xarita esa katta maydon uchun tuziladi va proyeksiyadan foydalanadi.</p><h3>Masshtab turlari</h3><ul><li><strong>Sonli masshtab</strong>: 1:10 000 → 1 sm = 100 m</li><li><strong>Chiziqli masshtab</strong>: grafik ko'rinishda o'lchash uchun</li><li><strong>Og'zaki masshtab</strong>: \"1 santimetr — 1 kilometr\"</li></ul><h3>Grafik aniqlik</h3><p>Xaritada minimal o'lchov — 0.1–0.2 mm. 1:10 000 xaritada bu joydagi 1–2 metrga mos keladi.</p><h3>Nomenklatura</h3><p>Topografik xaritalar millionlik (1:1 000 000) varaqlarga asoslanib bo'linadi. 1:100 000 — 144 varaq, 1:50 000 — 4 bo'lim, 1:25 000 — yana 4, 1:10 000 — yana 4 qismga bo'linadi.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "50:00",
+      "videoUrl": "https://www.youtube.com/watch?v=GpVcuX0fOGk",
+      "videoDuration": "6:51",
       "hasTest": true,
       "hasPractical": true,
       "duration": "50 daqiqa",
@@ -114,8 +114,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Topografiyada qo‘llaniladigan koordinatalar va balandliklar sistemalari</h2><p>Geografik koordinatalar sistemasi. To‘g‘ri burchakli koordinatalar sistemasi. Balandlik sistemalari. Mutloq va nisbiy balandliklar.</p><p>Ob'ektning joylashuvini aniq belgilash uchun koordinata tizimlari qo'llaniladi.</p><h3>Geografik koordinatalar</h3><ul><li><strong>Kenglik (φ)</strong>: ekvatordan 0°–90° shimol/janub</li><li><strong>Uzunlik (λ)</strong>: Grinvichdan 0°–180° sharq/g'arb</li><li>Format: daraja–daqiqa–soniya (° ′ ″) yoki o'nli daraja</li></ul><h3>To'g'ri burchakli koordinatalar</h3><p>Gauss-Krüger proyeksiyasi asosida. O'zbekiston uchun 21–24 zonalar. X — shimol yo'nalishi, Y — sharq yo'nalishi + 500 km siljish.</p><h3>Balandlik sistemalari</h3><ul><li><strong>Mutloq balandlik (H)</strong>: dengiz sathidan yuqori balandlik</li><li><strong>Nisbiy balandlik (h)</strong>: ikki nuqta orasidagi balandlik farqi</li><li><strong>Baltika sistemasi</strong>: O'zbekistonda qo'llaniladigan nol sath</li></ul>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "55:00",
+      "videoUrl": "https://www.youtube.com/watch?v=pbd_uSLQAb4",
+      "videoDuration": "17:39",
       "hasTest": true,
       "hasPractical": true,
       "duration": "55 daqiqa",
@@ -133,8 +133,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Oriyentirlash burchaklari</h2><p>Chiziqlarni oriyentirlash. haqiqiy azimut, direksion burchak, magnit azimuti va rumb. Ular orasidagi munosabat. Xarita va planlarda azimut, rumb va direksion burchaklarni aniqlash.</p><p>Oriyentirlash — biror yo'nalishni meridian yoki boshqa mos chiziqqa nisbatan aniqlash. Topografiyada uch turdagi burchak ishlatiladi.</p><h3>Haqiqiy azimut (A)</h3><p>Haqiqiy (geografik) meridian shimoliy yo'nalishidan soat strelkasi bo'yicha o'lchangan burchak. Diapazoni: 0°–360°.</p><h3>Magnit azimut (Am)</h3><p>Magnit meridian shimolidan o'lchangan azimut. Magnit og'ishini hisobga olish zarur: A = Am ± δ.</p><h3>Direksion burchak (α)</h3><p>Koordinata tizimining shimol yo'nalishidan soat strelkasi bo'yicha o'lchangan burchak. Topografik xaritalarda asosiy qo'llaniladigan burchak.</p><h3>Rumb (r)</h3><p>Meridiandin o'tkir burchak: shimol-sharq (ŠSh), janub-sharq (JSh) va b. Diapazoni: 0°–90°.</p><h3>O'zaro munosabat</h3><ul><li>α = A ± (γ − δ), bu yerda γ — meridian yaqinlashuvi</li><li>Rumbdan direksion burchakka o'tish: NE: α=r; SE: α=180°−r; SW: α=180°+r; NW: α=360°−r</li></ul>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "48:00",
+      "videoUrl": "https://www.youtube.com/watch?v=iBB3IovznHs",
+      "videoDuration": "17:22",
       "hasTest": true,
       "hasPractical": true,
       "duration": "50 daqiqa",
@@ -152,8 +152,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Yer relyefi va uni plan va xaritalarda tasvirlash</h2><p>Relyefni tasvirlash usullari. Relyefni gorizontallar bilan  tasvirlash. Topografik plan va xaritalar shartli belgilari. Topografik xaritada bajariladigan mashqlar.</p><p>Rel'ef — yer yuzasining notekis shakllari majmuasi. Topografiyada rel'ef gorizontallar yordamida tasvirlanadi.</p><h3>Gorizontal nima?</h3><p>Gorizontal — bir xil absolyut balandlikdagi nuqtalarni birlashtiruvchi yopiq egri chiziq. Kesim balandligi (h) — qo'shni gorizontallar orasidagi balandlik farqi.</p><h3>Gorizontal turlari</h3><ul><li><strong>Asosiy gorizontallar</strong>: to'liq chiziq, asosiy kesim balandligida</li><li><strong>Qalinlashtirilgan</strong>: har 5-chi, balandlik raqami yoziladi</li><li><strong>Yordamchi</strong>: asosiy kesimning yarmida, punktir chiziq</li></ul><h3>Rel'ef shakllari</h3><ul><li><strong>Tog' (tepa)</strong>: markazdan tashqariga qiyalik — gorizontallar qalin</li><li><strong>Qozon (chuqurlik)</strong>: ichkariga qarab — bergshtrix ichga</li><li><strong>Tizma</strong>: cho'zilgan balandlik</li><li><strong>Vodiy</strong>: ikki tizma orasidagi past joy</li><li><strong>Egat</strong>: suv yig'iladigan chiziq</li></ul><h3>Qiyalik hisoblash</h3><p>Qiyalik: i = h/d, bu yerda h — balandlik farqi, d — gorizontal masofa (joydagi). Masalan: h=5m, d=100m → i=0.05 yoki 5‰.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "52:00",
+      "videoUrl": "https://www.youtube.com/watch?v=NYJtpudVaJo",
+      "videoDuration": "12:59",
       "hasTest": true,
       "hasPractical": true,
       "duration": "55 daqiqa",
@@ -171,8 +171,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Burchaklarni o‘lchash</h2><p>Gorizontal burchakni o‘lchash mohiyati; teodolitlarni sinflanishi va tuzilishi. Gorizontal burchaklarni o‘lchash prinsipi va usullari. Teodolitni nuqtada o‘rnatish va ish holatga keltirish. Vertikal burchaklarni o‘lchash, burchak o‘lchash aniqligi. Elektron teodolitlar haqida ma’lumot.</p><p>Teodolit — gorizontal va vertikal burchaklarni yuqori aniqlikda o'lchovchi geodezik asbob. Topografiyada asosiy o'lchov asbobi hisoblanadi.</p><h3>Teodolit tuzilishi</h3><ul><li><strong>Gorizontal doira (limb)</strong>: 0°–360° bo'lingan</li><li><strong>Vertikal doira</strong>: balandlik burchaklarini o'lchaydi</li><li><strong>Alhidada</strong>: aylanadigan qism, o'qish qurilmasi</li><li><strong>Nivelirlash vidalari</strong>: asbobni gorizontallashtirish</li><li><strong>Tripod (shtativ)</strong>: ustun</li></ul><h3>Burchak o'lchash usullari</h3><ul><li><strong>Oddiy usul</strong>: bir marta o'lchash, KL va KO'</li><li><strong>Takrorlash usuli</strong>: bir necha marta yig'ish, o'rtacha olish</li><li><strong>Raundlar usuli</strong>: bir necha yo'nalish mavjud bo'lganda</li></ul><h3>Xatolar</h3><p>Asbob xatolari: kollimatsiya xatosi, teodolit o'qi og'ishi. Ular KL va KO' o'rtachasini olish yo'li bilan bartaraf etiladi.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "58:00",
+      "videoUrl": "https://www.youtube.com/watch?v=25n6S190k-Y",
+      "videoDuration": "12:59",
       "hasTest": true,
       "hasPractical": true,
       "duration": "60 daqiqa",
@@ -190,8 +190,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Teodolit syomkasi</h2><p>Teodolit syomkasining mohiyati, teodolit yo‘llarni o‘tkazish. Teodolit yo‘llarida burchak va tomonlar uzunligini o‘lchash. Tafsilotlarni syomka qilish usullari va teodolit syomka planni rasmiylashtirish.</p><p>Teodolit syomkasi — teodolit va lenta (yoki elektron tachimetr) yordamida poligon va situatsiyani o'lchash. Natijada plan tuziladi.</p><h3>Syomka turlari</h3><ul><li><strong>Poligonometriya</strong>: bog'liq poligon — burchak va masofa o'lchash</li><li><strong>Tachimetriya</strong>: tachimetr yordamida tez syomka</li><li><strong>Aerosuratga olish</strong>: samolyot/drondan fotosurat</li></ul><h3>Teodolit yurishi</h3><ol><li>Bosh nuqtalar aniqlash (koordinata ma'lum)</li><li>Har bir stantsiyada burchak va masofa o'lchash</li><li>Koordinatalarni hisoblash (poligon yurish)</li><li>Xatoni baholash va taqsimlash</li><li>Planmetr tuzish</li></ol><h3>Qabul qilinadigan xatolar</h3><ul><li>Burchak yopilish xatosi: fβ ≤ 1′√n</li><li>Koordinata yopilish xatosi: fs ≤ 1/2000</li></ul>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "55:00",
+      "videoUrl": "https://www.youtube.com/watch?v=0mbsl5Sh2-M",
+      "videoDuration": "10:54",
       "hasTest": true,
       "hasPractical": true,
       "duration": "55 daqiqa",
@@ -209,8 +209,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Nivelirlash</h2><p>Nivelirlashning mohiyati va turlari. Geometrik nivelirlash usullari. Ketma - ket geometrik nivelirlash. Nivelirlar turi. Aniq va texnik nivelirlar tuzilishi. Nivelir reykalari. Elektron raqamli nivelirlar haqida ma’lumot.</p><p>Nivelirlash — nuqtalarning balandligini aniqlash jarayoni. Geodezik, qurilish, gidrologiya va boshqa sohalarda keng qo'llaniladi.</p><h3>Nivelirlash turlari</h3><ul><li><strong>Geometrik nivelirlash</strong>: gorizontal nurtadan o'qish olish — eng aniq usul</li><li><strong>Trigonometrik</strong>: teodolit yordamida burchak o'lchash orqali</li><li><strong>Barometrik</strong>: havo bosimi farqiga asosan</li><li><strong>Gidrostatik</strong>: suv sathi teng bo'ladi tamoyiliga asosan</li></ul><h3>Geometrik nivelirlash</h3><p>Nivelir — gorizontal nurni ta'minlovchi asbob. Reyka — balandlikni o'lchaydigan shkala.</p><ul><li>Oldinga o'qish: a (orqa nuqtaga)</li><li>Oldinga o'qish: b (oldingi nuqtaga)</li><li>Balandlik farqi: h = a − b</li></ul><h3>Nivelirlash tartibi</h3><ol><li>Stantsiyani o'rnatish va gorizontallashtirish</li><li>Orqa reykadan o'qish (a)</li><li>Oldingi reykadan o'qish (b)</li><li>h = a − b hisoblash</li><li>Balandlikni hisoblash: H₂ = H₁ + h</li></ol>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "60:00",
+      "videoUrl": "https://www.youtube.com/watch?v=LV_shHEYT7E",
+      "videoDuration": "10:33",
       "hasTest": true,
       "hasPractical": true,
       "duration": "60 daqiqa",
@@ -230,8 +230,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Xarita va boshqa kartografik asarlar</h2><p>Xaritaga ta’rif. Umumgeografik va mavzuli xaritalarni elementlari. Geografik atlaslar, sistemali kartografik asar sifatida.</p><p>Xarita — yer yuzasini yoki uning qismini masshtabda tekislikka proyeksiyalangan tasviri. Kartografik asarlar orasida xaritalar, atlaslar, globuslar va kartogrammalar mavjud.</p><h3>Xaritaning asosiy xususiyatlari</h3><ul><li><strong>Masshtab</strong>: haqiqiy masofaning xaritadagi nisbati</li><li><strong>Proyeksiya</strong>: yer sharini tekislikka o'tkazish usuli</li><li><strong>Generalizatsiya</strong>: axborotni tanlash va soddalashtirish</li><li><strong>Legenda</strong>: belgilar izohi</li></ul><h3>Atlas</h3><p>Atlas — tizimli tartibda tuzilgan xaritalar to'plami. Maktab, ilmiy, milliy, dunyo atlaslaridan iborat. Loyihalash konsepsiyasi, mazmun va dizayn birligi atlasni oddiy xaritalar to'plamidan ajratib turadi.</p><h3>Xarita turlari (maqsad bo'yicha)</h3><ul><li>Umumgeografik: hududni har tomonlama ko'rsatadi</li><li>Tematik: biror hodisani batafsil ko'rsatadi (iqlim, aholiy va b.)</li><li>Maxsus: navigatsiya, harbiy va boshqalar</li></ul>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "45:00",
+      "videoUrl": "https://www.youtube.com/watch?v=kiMyBSRBEc0",
+      "videoDuration": "13:00",
       "hasTest": true,
       "hasPractical": true,
       "duration": "45 daqiqa",
@@ -249,8 +249,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Xaritani matematik asosi</h2><p>Yer ellipsoidi. Masshtablar. Kartografik proyeksiyalar haqida tushuncha, ularni turlari, proyeksiyalarni tasnifi.</p><p>Xarita tuzish uchun yer yuzasini matematik jihatdan tekislikka o'tkazish zarur. Buning uchun ellipsoid, masshtab va proyeksiya tushunchalari muhim.</p><h3>Ellipsoid</h3><p>Yer ellipsoid shaklida qabul qilinadi. O'zbekistonda Krasovskiy ellipsoidi (1940): a=6 378 245 m, b=6 356 863 m.</p><h3>Masshtab buzilishlari</h3><p>Proyeksiya jarayonida uzunlik, burchak va maydon buzilishi yuzaga keladi. Buzilish turiga qarab proyeksiyalar: <strong>konform</strong> (burchakni saqlaydi), <strong>ekvivalent</strong> (maydonni saqlaydi), <strong>ekvidistant</strong> (masofani saqlaydi).</p><h3>Proyeksiyalar</h3><ul><li><strong>Silindrli</strong>: Merkator — navigatsiya uchun</li><li><strong>Konusli</strong>: Lambert — o'rta kengliklardagi mamlakatlar</li><li><strong>Azimutli</strong>: qutb hududlari</li><li><strong>Gauss-Krüger</strong>: topografik xaritalar uchun</li></ul>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "50:00",
+      "videoUrl": "https://www.youtube.com/watch?v=oTTTMwmBOno",
+      "videoDuration": "13:08",
       "hasTest": true,
       "hasPractical": true,
       "duration": "50 daqiqa",
@@ -268,8 +268,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Proyeksiyalar tanlash.</h2><p>Dunyo, yarimsharlar, materiklar va davlatlar xaritalari uchun proyeksiyalar.</p><p>Proyeksiyani tanlash — xarita tuzishdagi eng muhim qarorlardan biri. Noto'g'ri proyeksiya tanlash katta xatoliklarga olib keladi.</p><h3>Tanlash mezonlari</h3><ul><li><strong>Maqsad</strong>: navigatsiya → konform; maydon hisoblash → ekvivalent</li><li><strong>Hudud o'lchami va shakli</strong>: katta hudud → maxsus proyeksiya</li><li><strong>Joylashuv</strong>: qutbiy → azimutli; ekvatorial → silindrli; o'rta kengliklar → konusli</li></ul><h3>Mashhur proyeksiyalar</h3><ul><li><strong>Merkator (1569)</strong>: navigatsiya uchun, rumb chiziqlarini to'g'ri chiziq ko'rsatadi</li><li><strong>Lambert konus</strong>: AQSh, Kanada va Yevropa xaritalari</li><li><strong>Robinson</strong>: dunyo xaritasi — buzilishlar muvozanati</li><li><strong>Mollveide</strong>: maydon tengligini saqlaydi</li></ul><h3>Web Mercator</h3><p>Google Maps, OpenStreetMap va boshqa veb-xaritalarda EPSG:3857 — Sferik Merkator proyeksiyasi ishlatiladi.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "48:00",
+      "videoUrl": "https://www.youtube.com/watch?v=foNVvsIGAzw",
+      "videoDuration": "9:12",
       "hasTest": true,
       "hasPractical": false,
       "duration": "48 daqiqa",
@@ -287,8 +287,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Kartografik tasvirlash usullari</h2><p>Kartografik belgilar; ularni funksiyasi va qo‘llanilishi. Tasvirlash usullari: belgilar, teng chiziqlar, sifatli rang va boshqalar.</p><p>Kartografik tasvirlash usullari — tematik xaritalarda hodisalarni vizual ifodalash yo'llari. To'g'ri usul tanlash xaritaning o'qiluvchanligini ta'minlaydi.</p><h3>Asosiy usullar</h3><ul><li><strong>Areallar usuli</strong>: hodisaning tarqalish zonasini ko'rsatadi (rangli fon)</li><li><strong>Kartogramma</strong>: ma'muriy birliklar bo'yicha intensivlikni rang bilan ifodalaydi</li><li><strong>Kartodiagramma</strong>: har bir birlik uchun diagramma chiziladi</li><li><strong>Nuqtali usul</strong>: har bir nuqta ma'lum miqdorni anglatadi (aholi, mol boshi)</li><li><strong>Izochiziqlar</strong>: bir xil qiymatli nuqtalarni birlashtiradi (izoterma, izobar)</li><li><strong>Harakatlanish strelkalari</strong>: oqim, migratsiya yo'nalishlarini ko'rsatadi</li></ul><h3>Belgilar</h3><ul><li>Geometrik (nuqta, doira, kvadrat) — aniq joylashuvni ko'rsatadi</li><li>Piktogramma — ob'ektga mos rasm (fabrika, aeroport)</li><li>Harf belgilar — qisqartirilgan matn</li></ul>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "52:00",
+      "videoUrl": "https://www.youtube.com/watch?v=nIZF8b0OCyg",
+      "videoDuration": "13:37",
       "hasTest": true,
       "hasPractical": true,
       "duration": "50 daqiqa",
@@ -306,8 +306,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Relyefni tasvirlash usullari</h2><p>Shkalalarni ishlab chiqish, har xil tasvirlash usullarini birgalikda qo‘llash. Relyefni tasvirlash usullari haqida tushuncha.</p><p>Rel'efni xaritada to'g'ri ifodalash — kartografiyaning eng muhim vazifalaridan biri. Turli usullar mavjud, ularning har biri o'z afzallik va kamchiliklariga ega.</p><h3>Gorizontallar usuli</h3><p>Topografik xaritalardagi asosiy usul. Balandlikni aniq ko'rsatadi, qiyalik va shakl o'qiladi. Kamchiligi: murakkab rel'ef qiyinroq o'qiladi.</p><h3>Shtrix usuli</h3><p>Gerber-Leman shtrihlari: qiylik qanchalik katta bo'lsa, shtrixlar qanchalik qalin. Qadimiy usul, hozir kamdan-kam ishlatiladi.</p><h3>Rang-balandlik shkala</h3><p>Balandlik zonalari turli ranglar bilan ko'rsatiladi: yashil (past), sariq, jigarrang (baland), oq (qor). Umumgeografik xaritalarda keng qo'llaniladi.</p><h3>Analitik relyef</h3><p>Kompyuter yordamida DEM (raqamli balandlik modeli) dan: hillshading (yoritish), slope (qiyalik), aspect (ekspozitsiya) xaritalari yaratiladi.</p><h3>Profil</h3><p>Tanlangan chiziq bo'ylab masofa–balandlik grafigi. Yo'l qurish, quvur o'tkazish uchun muhim.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "50:00",
+      "videoUrl": "https://www.youtube.com/watch?v=_I2tQk9lQZk",
+      "videoDuration": "14:26",
       "hasTest": true,
       "hasPractical": true,
       "duration": "50 daqiqa",
@@ -325,8 +325,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Kartografik generalizatsiya</h2><p>Generalizatsiyani mohiyati va omillari. Generalizatsiyani turlari va yo‘llari. Punktlarda, chiziqlarda va maydonlarda tarqalgan xodisalarni generalizatsiya qilish.</p><p>Generalizatsiya — xaritadagi axborotni maqsad va masshtabga mos ravishda tanlash, soddalashtirish va umumlashtirish jarayoni. \"Hamma narsani ko'rsatib bo'lmaydi\" — asosiy tamoyil.</p><h3>Generalizatsiya turlari</h3><ul><li><strong>Tanlash (seleksiya)</strong>: muhim ob'ektlarni qoldirish, ahamiyatsizlarini chiqarib tashlash</li><li><strong>Umumlashtirish</strong>: konturlarni soddalashtirish, kichik maydonlarni birlashtirish</li><li><strong>Siljitish</strong>: masshtab sababli bir-biriga yaqin ob'ektlarni ajratish uchun</li><li><strong>Yiriklashtirish</strong>: kichik ob'ektlarni kattalatirish (masshtabdan kichik bo'lsa ham)</li></ul><h3>Generalizatsiyaga ta'sir etuvchi omillar</h3><ul><li>Masshtab: kichik masshtab — ko'proq generalizatsiya</li><li>Maqsad: turizm xaritasi va harbiy xarita farqlanadi</li><li>Hudud: shahar batafsil, cho'l soddalashtirilib ko'rsatiladi</li></ul><h3>Generalizatsiya mezonlari</h3><p>Minimal o'lcham: tekislikda 0.5 mm², chiziqda 0.4 mm kenglik. Bundan kichik ob'ektlar olib tashlanadi yoki yiriklantiriladi.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "47:00",
+      "videoUrl": "https://www.youtube.com/watch?v=BHdz51viyx4",
+      "videoDuration": "14:57",
       "hasTest": true,
       "hasPractical": false,
       "duration": "45 daqiqa",
@@ -344,8 +344,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik xarita va atlaslar va ularni tiplari</h2><p>Geografik xaritalarni tayyorlash usullari. Xaritalar dasturi, xaritani tuzish taxrir qilish. Umumgeografik, mavzuli va maxsus xaritalarni loyihalash usullari.</p><p>Zamonaviy xarita va atlaslar murakkab texnologik jarayon asosida yaratiladi. Loyihalash bosqichi — eng muhim qarorlar qabul qilinadigan bosqich.</p><h3>Atlaslar tipologiyasi</h3><ul><li><strong>Maktab atlasi</strong>: o'quv maqsadi, sodda tasvirlash</li><li><strong>Milliy atlas</strong>: mamlakatni har tomonlama ko'rsatadi</li><li><strong>Ilmiy-ma'lumotnoma</strong>: ilmiy tadqiqot uchun</li><li><strong>Sayohat atlasi</strong>: navigator, turist</li></ul><h3>Loyihalash bosqichlari</h3><ol><li>Konsepsiya va maqsad belgilash</li><li>Mazmun tuzilmasi (bo'limlar, xaritalar ro'yxati)</li><li>Proyeksiya va masshtabni tanlash</li><li>Dizayn standartini ishlab chiqish</li><li>Ma'lumot to'plash va qayta ishlash</li><li>Xaritalarni tuzish va tahrirlash</li><li>Chop etish yoki raqamli nashr</li></ol><h3>Raqamli kartografiya</h3><p>GAT (QGAT, ArcGAT), Adobe Illustrator, Mapbox kabi vositalar zamonaviy atlas tuzishda ishlatiladi.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "55:00",
+      "videoUrl": "https://www.youtube.com/watch?v=KPc2i6DcEmw",
+      "videoDuration": "13:26",
       "hasTest": true,
       "hasPractical": true,
       "duration": "55 daqiqa",
@@ -363,8 +363,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Xaritalardan foydalanish</h2><p>Xaritalardan foydalanish haqida tushuncha. Xaritalardan foydalanishni asosiy usullari. Kartografik tadqiqot usuli.</p><p>Xaritadan foydalanish — topografik va tematik xaritalardan amaliy ma'lumot olish ko'nikmalari majmuasi.</p><h3>Masofani o'lchash</h3><ul><li>Chizg'ich bilan to'g'ri chiziq masofa: L = l × M (l — xaritadagi, M — masshtab maxraj)</li><li>Kurvimetr bilan egri chiziqli masofa</li><li>Chiziqli masshtabdan o'qish</li></ul><h3>Maydon hisoblash</h3><ul><li>Analitik usul: koordinatalar matritsasi</li><li>Grafik usul: kartada kvadratlash</li><li>Planimetr bilan o'lchash</li></ul><h3>Azimut va yo'nalish aniqlash</li></h3><ul><li>Transportir yordamida burchak o'lchash</li><li>Magnit azimutni haqiqiyga aylantirish: A = Am + δ</li></ul><h3>Profil tuzish</h3><p>Gorizontallarni kesuvchi chiziq bo'ylab balandlik grafigi: x — masofa, y — balandlik.</p><h3>Koordinata aniqlash</h3><p>To'g'ri burchakli koordinatalar: km to'ri bo'yicha X va Y; geografik: ramkadan interpolatsiya.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "50:00",
+      "videoUrl": "https://www.youtube.com/watch?v=TAlcCjwo2BQ",
+      "videoDuration": "11:28",
       "hasTest": true,
       "hasPractical": true,
       "duration": "50 daqiqa",
@@ -382,8 +382,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik xarita va atlaslarni tahlil qilish va baholash</h2><p>Xaritalarni tahlil qilish va baholash haqida tushuncha. Xaritalarni ishonchliligi. Xaritalarni matematik asosi. Mazmunini to‘liqligini tahlil qilish. Informatsiya hajmini baholash haqida. Xaritalarni jihozlash sifatini baholash. Atlaslarni tahlil qilish va baholash.</p><p>Xarita sifatini baholash — uni ishlatishdan oldin o'tkazilishi shart bo'lgan tahlil. Har qanday xarita o'z cheklovi va xatolariga ega.</p><h3>Baholash mezonlari</h3><ul><li><strong>Ishonchliligi</strong>: ma'lumot manbayi, yangilanish sanasi</li><li><strong>Aniqligi</strong>: masshtab aniqligi, proyeksiya buzilishlari</li><li><strong>To'liqligi</strong>: hududning qanchalik batafsil ko'rsatilgani</li><li><strong>Hozirgiligi</strong>: oxirgi yangilanish</li><li><strong>Legenda va metadata sifati</strong></li><li><strong>Dizayn va o'qiluvchanlik</strong></li></ul><h3>Kartometrik tahlil</h3><p>Masofalar, maydonlar, burchaklar va koordinatalarni aniqlik bilan tekshirish. Namuna nuqtalarni yerda GPS bilan tekshirish.</p><h3>Vizual-grafik tahlil</h3><p>Ranglar, shtrixlar, belgilar izchilligi; matn joylashuvi; umumiy estetik muvozanat.</p><h3>Raqamli xarita baholash</h3><p>Metadata standartlari (ISO 19115), CRS to'g'riligi, topologik izchillik, atribut aniqligi.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "52:00",
+      "videoUrl": "https://www.youtube.com/watch?v=p3ytewCCfls",
+      "videoDuration": "8:59",
       "hasTest": true,
       "hasPractical": true,
       "duration": "50 daqiqa",
@@ -403,8 +403,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik axborot tizimlari va asoslari</h2><p>Geografik axborot tizimlari fani tushunchasi va vazifalari. Zamonaviy GAT texnalogiyalarining roli, GAT to‘g‘risida umumiy ma’lumot.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "50:00",
+      "videoUrl": "https://www.youtube.com/watch?v=9zvoMyX72_A",
+      "videoDuration": "14:33",
       "hasTest": true,
       "hasPractical": true,
       "duration": "50 daqiqa",
@@ -422,8 +422,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>GAT ni qo‘llanilish sohalari</h2><p>Asosiy ishlatiladigan termin va atamalar.Tizimning qo‘llanilish sohalari. Geomatika tushunchasi va tizimdagi o‘rni. Geokodlash.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "48:00",
+      "videoUrl": "https://www.youtube.com/watch?v=xObnG2_jM4c",
+      "videoDuration": "17:14",
       "hasTest": true,
       "hasPractical": true,
       "duration": "48 daqiqa",
@@ -441,8 +441,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik axborot tizimlari uchun ma’lumotlarni to‘plash va uni kiritish</h2><p>Ma’lumot va axborot to‘g‘risida tushuncha. Ma’lumotlarni to‘plash usullari. Ma’lumot to‘plashning bosqichlari. Asosiy geografik ma’lumot olish turlari.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "55:00",
+      "videoUrl": "https://www.youtube.com/watch?v=9f1KY5_VSpA",
+      "videoDuration": "14:30",
       "hasTest": true,
       "hasPractical": true,
       "duration": "55 daqiqa",
@@ -460,8 +460,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Rastr va vektor mohiyati</h2><p>Rastr va vektor ma’lumotolish. Yordamchi yoki ikkilamchi geografik ma’lumotolish. Raqamli fotogrammetriya orqali ma’lumotolish. GPS qurilmasi orqali ma’lumot olish.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "52:00",
+      "videoUrl": "https://www.youtube.com/watch?v=gImRJsX3N0w",
+      "videoDuration": "14:52",
       "hasTest": true,
       "hasPractical": true,
       "duration": "52 daqiqa",
@@ -479,8 +479,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Internet manbalaridan geoma’lumotlar olish</h2><p>Tashqi manbalardan ma’lumot olish. Geografik ma’lumot formatlari.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "48:00",
+      "videoUrl": "https://www.youtube.com/watch?v=IQ0ajbKeXDM",
+      "videoDuration": "15:56",
       "hasTest": true,
       "hasPractical": true,
       "duration": "48 daqiqa",
@@ -498,8 +498,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik axborot tizimida axborotlarni tashkillashtirish va qayta ishlash</h2><p>Raqamli maxsus GAT texnalogiyalari va tasvirlashning qoidalari. Boshqariladigan raqamlashtirish va vektorizatsiyalash. Topologiya.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "58:00",
+      "videoUrl": "https://www.youtube.com/watch?v=oU751iPFxzA",
+      "videoDuration": "10:41",
       "hasTest": true,
       "hasPractical": true,
       "duration": "58 daqiqa",
@@ -517,8 +517,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geoma’lumotlar bazasi</h2><p>Ma’lumotni MBBT jadvallarida joylashtirish. Ma’lumotlar bazasini loyihalash. SQL to‘g‘risida tushuncha. Indekslashning so‘rov jarayonidagi ahamiyati.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "55:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Io7YULZqkZA",
+      "videoDuration": "9:54",
       "hasTest": true,
       "hasPractical": true,
       "duration": "55 daqiqa",
@@ -536,8 +536,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Ma’lumotlar bazasi haqida tushuncha</h2><p>Ma’lumotlar bazasini boshqarish tizimi (MBBT). Ma’lumotlar bazasini boshqaruvchi dasturlar. MBBT ning turlari. MBBT ning afzalliklari. MBBT ning vazifalari.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "55:00",
+      "videoUrl": "https://www.youtube.com/watch?v=l4RXucRwqhI",
+      "videoDuration": "10:59",
       "hasTest": true,
       "hasPractical": true,
       "duration": "55 daqiqa",
@@ -555,8 +555,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik axborot tizimida ma’lumotlarni tahlil qilish</h2><p>Geografiyada GAT ma’lumotlari to‘plash usullari. GATda kartografik tasvirlash usullari. Geovizuallashtirish tushunchasi mohiyati.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "60:00",
+      "videoUrl": "https://www.youtube.com/watch?v=amoyN0wn4xU",
+      "videoDuration": "12:54",
       "hasTest": true,
       "hasPractical": true,
       "duration": "60 daqiqa",
@@ -574,8 +574,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik axborot tizimida ma’lumotlarni tahlil qilish</h2><p>Modellashtirish va modellar. GATda fazoviy modellashtirish. Fazoviy ma’lumotlarning formatlari. Geografiyada GAT ma’lumotlarni geofazoviy tahlil qilish.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "62:00",
+      "videoUrl": "https://www.youtube.com/watch?v=VqRdd3UKCn8",
+      "videoDuration": "10:45",
       "hasTest": true,
       "hasPractical": true,
       "duration": "62 daqiqa",
@@ -593,8 +593,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geofazoviy tahlil tushunchasi va usullari</h2><p>Geofazoviy tahlil to‘g‘risida tushuncha. Geofazoviy tahlil usullari. Geofazoviy o‘lchovlar. Overley operatsiyasi. Tarmoq tahlili. Yer yuzasi tahlili.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "55:00",
+      "videoUrl": "https://www.youtube.com/watch?v=pJdrNY-Vr1k",
+      "videoDuration": "5:05",
       "hasTest": true,
       "hasPractical": true,
       "duration": "55 daqiqa",
@@ -612,8 +612,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik tadqiqotlarda olingan ma’lumotlarni GAT da aks ettirish</h2><p>Geotasvirlash usullari. Sinflash, qayta sinflash, kartani qiyoslash, grafik va hisobot ko‘rinishlari, karta orqali tasvirlash. Elektron kartalar tizimi. Plotter va uning qo‘llanilishi.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "58:00",
+      "videoUrl": "https://www.youtube.com/watch?v=34VJjCP8Wp0",
+      "videoDuration": "14:34",
       "hasTest": true,
       "hasPractical": true,
       "duration": "58 daqiqa",
@@ -631,8 +631,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>GATda geofazoviy ma’lumotlarning uch o‘lchovli tasviri</h2><p>GAT texnologiyalari yordamida geofazoviy ma’lumotlarning uch o‘lchovli tasviri. Uch o‘lchamli tasvirlash. Relyefning raqamli modeli (RRM-DEM) va Joyning raqamli modeli (JRM-DTM).</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "55:00",
+      "videoUrl": "https://www.youtube.com/watch?v=Uy8euG5wqGA",
+      "videoDuration": "11:48",
       "hasTest": true,
       "hasPractical": true,
       "duration": "55 daqiqa",
@@ -650,8 +650,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>GATda aqlli shahar loyihasi va uning uch o‘lchovli modeli</h2><p>GAT texnologiyalari orqali shaharning uch o‘lchovli modeli (Smart city). Geofazoviy ma’lumotlarni uch o‘lchovli tasvirlash.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "52:00",
+      "videoUrl": "https://www.youtube.com/watch?v=N5EYle_oJPE",
+      "videoDuration": "14:55",
       "hasTest": true,
       "hasPractical": true,
       "duration": "52 daqiqa",
@@ -669,8 +669,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik axborot tizimida boshqaruvni tashkillashtirish</h2><p>Geografik axborot tizimida boshqaruvning o‘rni va vazifalari. Dasturiy ta’minot va uning turlari. Geografik axborot dasturlarini o‘rnatishga bo‘lgan talablarni o‘rganish. Tizimda qo‘llaniladigan kompyuter texnologiyalari va ularni boshqarish. Ekspert tizimlar to‘g‘risida tushunchalar.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "65:00",
+      "videoUrl": "https://www.youtube.com/watch?v=ifr_rjeoKzs",
+      "videoDuration": "12:52",
       "hasTest": true,
       "hasPractical": true,
       "duration": "65 daqiqa",
@@ -688,8 +688,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik axborot tizimining zamonaviy rivojlanishi</h2><p>Geografik axborot tizimini ishlatishda multimedia vositalarining o‘rni. Geografik axborot tizimi dasturlari va ma’lumotlarini internet tarmog‘i orqali o‘rganish. Uch o‘lchamli modellarning o‘rni. Mobillashgan geografik axborot tizimini o‘rganish.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "50:00",
+      "videoUrl": "https://www.youtube.com/watch?v=3E2M4ue-wzo",
+      "videoDuration": "14:59",
       "hasTest": true,
       "hasPractical": true,
       "duration": "50 daqiqa",
@@ -707,8 +707,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>Geografik tadqiqotlarda masofadan zondlash haqida umumiy ma’lumotlar</h2><p>Raqamli xaritalash. Masofadan zondlash texnologiyasi. Masofadan zondlash orqali olingan maxsulot. Geoaxborot tizimining masofadan zondlash bilan o‘zaro aloqadorligi.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "53:00",
+      "videoUrl": "https://www.youtube.com/watch?v=hqEzsAWr1UQ",
+      "videoDuration": "10:05",
       "hasTest": true,
       "hasPractical": true,
       "duration": "53 daqiqa",
@@ -726,8 +726,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>GATda kosmik suratlarni olish usullari</h2><p>Kosmik suratlarni olish usullari. Masofadan ma’lumot olishdagi muammolar. Turli kosmik suratlarning xususiyatlari to‘g‘risida ma’lumotlar. Global Pozitsiyalash tizimi (GPS) va uning qo‘llanilishi. GPS-pryomniklar to‘g‘risida ma’lumotlar.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "48:00",
+      "videoUrl": "https://www.youtube.com/watch?v=2VyFEYCeswE",
+      "videoDuration": "12:55",
       "hasTest": true,
       "hasPractical": true,
       "duration": "48 daqiqa",
@@ -745,8 +745,8 @@ export const TOPICS = {
       "content": {
         "uz": "<h2>GAT texnologiyalari asosida aerokosmik suratlarni qayta ishlasah</h2><p>Aerokosmik suratlarni olish usullari. Aerokosmik suratlarni olishdagi muammolar. Turli aerokosmik suratlarning xususiyatlari to‘g‘risida ma’lumotlar.</p>"
       },
-      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "videoDuration": "45:00",
+      "videoUrl": "https://www.youtube.com/watch?v=JR1MYvKaJvI",
+      "videoDuration": "14:18",
       "hasTest": true,
       "hasPractical": true,
       "duration": "45 daqiqa",
@@ -8822,98 +8822,8 @@ export const TESTS = {
   }
 };
 
-export const VIDEOS = [
-  {
-    "id": "v1",
-    "subjectId": "kartografiya",
-    "topicId": "karto-1",
-    "title": {
-      "uz": "Kartografiya asoslari - 1-dars",
-      "ru": "Основы картографии - Урок 1",
-      "en": "Cartography Basics - Lesson 1"
-    },
-    "url": "https://www.youtube.com/watch?v=BHACKCNDMW8",
-    "thumbnail": "https://img.youtube.com/vi/BHACKCNDMW8/maxresdefault.jpg",
-    "duration": "42:15",
-    "views": 1234,
-    "date": "2024-01-15"
-  },
-  {
-    "id": "v2",
-    "subjectId": "kartografiya",
-    "topicId": "karto-2",
-    "title": {
-      "uz": "Xarita turlari - 2-dars",
-      "ru": "Виды карт - Урок 2",
-      "en": "Map Types - Lesson 2"
-    },
-    "url": "https://www.youtube.com/watch?v=kl7ziH4ULUE",
-    "thumbnail": "https://img.youtube.com/vi/kl7ziH4ULUE/maxresdefault.jpg",
-    "duration": "38:20",
-    "views": 987,
-    "date": "2024-01-22"
-  },
-  {
-    "id": "v3",
-    "subjectId": "topografiya",
-    "topicId": "topo-1",
-    "title": {
-      "uz": "Topografik xaritalar - 1-dars",
-      "ru": "Топографические карты - Урок 1",
-      "en": "Topographic Maps - Lesson 1"
-    },
-    "url": "https://www.youtube.com/watch?v=p_d3KalTvBI",
-    "thumbnail": "https://img.youtube.com/vi/p_d3KalTvBI/maxresdefault.jpg",
-    "duration": "44:20",
-    "views": 856,
-    "date": "2024-02-01"
-  },
-  {
-    "id": "v4",
-    "subjectId": "gis",
-    "topicId": "gis-1",
-    "title": {
-      "uz": "GAT tushunchasi - 1-dars",
-      "ru": "Понятие ГИС - Урок 1",
-      "en": "GIS Concepts - Lesson 1"
-    },
-    "url": "https://www.youtube.com/watch?v=qFx2_diyeMs",
-    "thumbnail": "https://img.youtube.com/vi/qFx2_diyeMs/maxresdefault.jpg",
-    "duration": "50:30",
-    "views": 2341,
-    "date": "2024-02-10"
-  },
-  {
-    "id": "v5",
-    "subjectId": "gis",
-    "topicId": "gis-2",
-    "title": {
-      "uz": "ArcGAT bilan ishlash - 2-dars",
-      "ru": "Работа с ArcGIS - Урок 2",
-      "en": "Working with ArcGIS - Lesson 2"
-    },
-    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-    "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
-    "duration": "68:45",
-    "views": 1567,
-    "date": "2024-02-18"
-  },
-  {
-    "id": "v6",
-    "subjectId": "topografiya",
-    "topicId": "topo-3",
-    "title": {
-      "uz": "Rel'ef va gorizontallar - 3-dars",
-      "ru": "Рельеф и горизонтали - Урок 3",
-      "en": "Relief and Contours - Lesson 3"
-    },
-    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-    "thumbnail": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
-    "duration": "51:40",
-    "views": 743,
-    "date": "2024-02-25"
-  }
-];
+// The Videos page builds its list from TOPICS[].videoUrl. Add entries here only to override a topic's video.
+export const VIDEOS = [];
 
 export const MATERIALS = [
   {
